@@ -1,0 +1,20 @@
+{
+  "name": "mobile-responsive-qa-matrix",
+  "version": "1.0.0",
+  "description": "Playwright multi-viewport responsive QA and horizontal-overflow detector across phone, tablet, and desktop breakpoints.",
+  "private": true,
+  "license": "MIT",
+  "author": "Sanwal Farooq",
+  "scripts": {
+    "test": "playwright test",
+    "test:mobile": "playwright test --project=iphone-se --project=pixel-7",
+    "test:tablet": "playwright test --project=ipad",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}
